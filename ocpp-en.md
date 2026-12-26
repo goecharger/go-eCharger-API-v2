@@ -99,7 +99,7 @@ Example: http://192.168.0.77/api/set?ocppe=true&ocppu=ws://ocpp.server:1234/char
 | ReserveNow                    | Reservation                |                        |
 | ClearChargingProfile          | Smart Charging             | Implemented            |
 | GetCompositeSchedule          | Smart Charging             | -                      |
-| SetChargingProfile            | Smart Charging             | Implemented            |
+| SetChargingProfile            | Smart Charging             | Implemented (`chargingProfilePurpose`: `ChargePointMaxProfile`, `TxDefaultProfile`, `TxProfile`) |
 | TriggerMessage                | Remote Trigger             | Implemented            |
 
 ## Supported config keys in GetConfiguration and ChangeConfiguration
@@ -146,7 +146,7 @@ The OCPP message `GetConfiguration` is used to retrieve a single or multiple con
 | LocalAuthListMaxLength                  | 9.2.2                          | -                            |
 | SendLocalListMaxLength                  | 9.2.3                          | -                            |
 | ReserveConnectorZeroSupported           | 9.3.1                          | -                            |
-| ChargeProfileMaxStackLevel              | 9.4.1                          | R                            |
+| ChargeProfileMaxStackLevel              | 9.4.1                          | R (20)                       |
 | ChargingScheduleAllowedChargingRateUnit | 9.4.2                          | R                            |
 | ChargingScheduleMaxPeriods              | 9.4.3                          | R                            |
 | ConnectorSwitch3to1PhaseSupported       | 9.4.4                          | R                            |
